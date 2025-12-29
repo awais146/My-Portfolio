@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+    <title>Awais Ahmed - Graphic Designer & Video Editor</title>
+    <meta name="description" content="Portfolio of Awais Ahmed - Professional Graphic Designer & Video Editor. Explore stunning thumbnails, video edits, and social media designs that speak and move.">
+    <meta property="og:title" content="Awais Ahmed - Graphic Designer & Video Editor">
+    <meta property="og:description" content="Designs that speak, edits that move. View my creative portfolio.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="header-container">
+            <div class="header-content">
+                <button class="logo-btn" onclick="scrollToSection('home')">
+                    Awais Ahmed
+                </button>
+
+                <nav class="desktop-nav">
+                    <button class="nav-link" onclick="scrollToSection('home')">Home</button>
+                    <button class="nav-link" onclick="scrollToSection('about')">About</button>
+                    <button class="nav-link" onclick="scrollToSection('skills')">Skills</button>
+                    
+                    <div class="dropdown">
+                        <button class="nav-link dropdown-toggle" onclick="togglePortfolioDropdown()">
+                            Portfolio
+                            <svg class="dropdown-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="6,9 12,15 18,9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="dropdown-menu" id="portfolioDropdown">
+                            <button class="dropdown-item" onclick="scrollToSection('thumbnails')">Thumbnails</button>
+                            <button class="dropdown-item" onclick="scrollToSection('video-edits')">Video Edits</button>
+                            <button class="dropdown-item" onclick="scrollToSection('social-media')">Social Media</button>
+                        </div>
+                    </div>
+                    
+                    <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+                </nav>
+
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <nav class="mobile-nav">
+                <button class="mobile-nav-link" onclick="scrollToSection('home')">Home</button>
+                <button class="mobile-nav-link" onclick="scrollToSection('about')">About</button>
+                <button class="mobile-nav-link" onclick="scrollToSection('skills')">Skills</button>
+                
+                <div class="mobile-dropdown">
+                    <button class="mobile-nav-link mobile-dropdown-toggle" onclick="toggleMobilePortfolioDropdown()">
+                        Portfolio
+                        <svg class="mobile-dropdown-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6,9 12,15 18,9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="mobile-dropdown-menu" id="mobilePortfolioDropdown">
+                        <button class="mobile-dropdown-item" onclick="scrollToSection('thumbnails')">Thumbnails</button>
+                        <button class="mobile-dropdown-item" onclick="scrollToSection('video-edits')">Video Edits</button>
+                        <button class="mobile-dropdown-item" onclick="scrollToSection('social-media')">Social Media</button>
+                    </div>
+                </div>
+                
+                <button class="mobile-nav-link" onclick="scrollToSection('contact')">Contact</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-image-container">
+                        <img src="https://i.postimg.cc/05pbn6jh/kkkkk.png" alt="Awais Ahmed" class="hero-image">
+                    </div>
+                    <h1 class="hero-title">Awais Ahmed</h1>
+                    <h2 class="hero-subtitle">Graphic Designer & Video Editor</h2>
+                    <p class="hero-tagline">Designs that speak, edits that move.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollToSection('portfolio')">View Portfolio</button>
+                        <button class="btn btn-outline" onclick="scrollToSection('contact')">Contact Me</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-container">
+                <div class="about-content">
+                    <div class="about-image-container">
+                        <img src="https://i.postimg.cc/05pbn6jh/kkkkk.png" alt="Awais Ahmed - About" class="about-image">
+                    </div>
+                    <div class="about-text">
+                        <h2 class="section-title">About Me</h2>
+                        <div class="about-description">
+                            <p>I'm a passionate Graphic Designer and Video Editor with a keen eye for detail and a love for creating visually stunning content. My work combines creativity with technical expertise to deliver designs that captivate and engage.</p>
+                            <p>From eye-catching thumbnails to compelling video edits, I specialize in bringing ideas to life through visual storytelling. Each project is an opportunity to push creative boundaries and deliver exceptional results.</p>
+                            <p>With years of experience in graphic design and video editing, I've worked on diverse projects ranging from social media content to professional video productions. My goal is always to create work that not only looks great but also effectively communicates your message.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="skills-container">
+                <div class="section-header">
+                    <h2 class="section-title">My Skills</h2>
+                    <p class="section-subtitle">Tools and technologies I work with</p>
+                </div>
+                <div class="skills-list">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Filmora</span>
+                            <span class="skill-percentage" id="filmora-percentage">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" id="filmora-progress" style="background-color: #00c4cc;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Photoshop</span>
+                            <span class="skill-percentage" id="photoshop-percentage">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" id="photoshop-progress" style="background-color: #31a8ff;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Canva</span>
+                            <span class="skill-percentage" id="canva-percentage">0%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" id="canva-progress" style="background-color: #00c4cc;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="portfolio-header">
+                <h2 class="section-title">My Work</h2>
+                <p class="section-subtitle">Explore my designs and edits below.</p>
+            </div>
+            
+            <!-- Thumbnails Section -->
+            <section id="thumbnails" class="thumbnails-section">
+                <div class="thumbnails-container">
+                    <div class="section-header">
+                        <h3 class="section-title">Thumbnails</h3>
+                        <p class="section-subtitle">Eye-catching designs that grab attention</p>
+                    </div>
+                    <div class="thumbnails-grid">
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/FRpwFgGb/turn-off-proffesional-mode-on-instagram.png" alt="Turn Off Professional Mode on Instagram" class="thumbnail-image" loading="lazy">
+                        </div>
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/sf8wYNBc/Add-a-heading-1.png" alt="Add a Heading Thumbnail" class="thumbnail-image" loading="lazy">
+                        </div>
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/B65Pjt1R/a55e3c26-9396-426a-8d5e-0810cde76b28.png" alt="Creative Thumbnail Design" class="thumbnail-image" loading="lazy">
+                        </div>
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/fyLWMb7v/HIDE-ONLINE-STATUS.png" alt="Hide Online Status Thumbnail" class="thumbnail-image" loading="lazy">
+                        </div>
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/qM6Chmsz/1863.png" alt="Professional Thumbnail Design" class="thumbnail-image" loading="lazy">
+                        </div>
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/HnysxhqY/2012-1.png" alt="Modern Thumbnail Design" class="thumbnail-image" loading="lazy">
+                        </div>
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/pL2ndKB0/Chat-GPT-Image-Aug-28-2025-01-00-40-AM.png" alt="AI Generated Thumbnail" class="thumbnail-image" loading="lazy">
+                        </div>
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/fT5RBpxC/PART-1.png" alt="Part 1 Thumbnail Design" class="thumbnail-image" loading="lazy">
+                        </div>
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/Kv9mnLbX/Untitled-design.png" alt="Untitled Design Thumbnail" class="thumbnail-image" loading="lazy">
+                        </div>
+                        <div class="thumbnail-item">
+                            <img src="https://i.postimg.cc/QxzR8qsX/Untitled-design-1.png" alt="Untitled Design Variant" class="thumbnail-image" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Video Edits Section -->
+            <section id="video-edits" class="video-edits-section">
+                <div class="video-edits-container">
+                    <div class="section-header">
+                        <h3 class="section-title">Video Edits</h3>
+                        <p class="section-subtitle">Professional video editing that tells your story</p>
+                    </div>
+                    <div class="videos-grid">
+                        <div class="video-item">
+                            <div class="video-wrapper">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/fwNWpDY0kzo" 
+                                    title="Professional Video Edit 1" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+                        <div class="video-item">
+                            <div class="video-wrapper">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/qA3wGCsCNoc" 
+                                    title="Professional Video Edit 2" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+                        <div class="video-item">
+                            <div class="video-wrapper">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/23fSOeC4TLs" 
+                                    title="Professional Video Edit 3" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+                        <div class="video-item">
+                            <div class="video-wrapper">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/TzqU-p4xvNk" 
+                                    title="Professional Video Edit 4" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+                        <div class="video-item">
+                            <div class="video-wrapper">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/RVOyJPA9Llo" 
+                                    title="Professional Video Edit 5" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+                        <div class="video-item">
+                            <div class="video-wrapper">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/Jo7-qzVJIJ0" 
+                                    title="Professional Video Edit 6" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen 
+                                    loading="lazy">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Social Media Section -->
+            <section id="social-media" class="social-media-section">
+                <div class="social-media-container">
+                    <div class="section-header">
+                        <h3 class="section-title">Social Media</h3>
+                        <p class="section-subtitle">Coming soon - Stay tuned for engaging social media content</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <div class="section-header">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <p class="section-subtitle">Let's create something amazing together</p>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/xpwnqkqr" method="POST">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name *</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email *</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="your.email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message *</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="Tell me about your project..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading" style="display: none;">
+                                <svg class="loading-spinner" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" opacity="0.25"/>
+                                    <path d="M12 2a10 10 0 0 1 10 10" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                                </svg>
+                                Sending...
+                            </span>
+                        </button>
+                        <div class="form-message" id="formMessage" style="display: none;"></div>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <a href="mailto:awaismehmood324@gmail.com" class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <p class="contact-label">Email</p>
+                            <p class="contact-value">awaismehmood324@gmail.com</p>
+                        </div>
+                    </a>
+                    <a href="tel:+923248930351" class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                        </div>
+                        <div class="contact-details">
+                            <p class="contact-label">Phone</p>
+                            <p class="contact-value">+92 324 8930351</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <nav class="footer-nav">
+                <button class="footer-link" onclick="scrollToSection('home')">Home</button>
+                <span class="footer-separator">|</span>
+                <button class="footer-link" onclick="scrollToSection('about')">About</button>
+                <span class="footer-separator">|</span>
+                <button class="footer-link" onclick="scrollToSection('portfolio')">Portfolio</button>
+                <span class="footer-separator">|</span>
+                <button class="footer-link" onclick="scrollToSection('contact')">Contact</button>
+            </nav>
+            <p class="footer-copyright">© 2025 Awais Ahmed. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
